@@ -1,0 +1,78 @@
+/* Grundsetup */
+body {
+    margin: 0;
+    padding: 0;
+    background: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ---------------- HEADER ---------------- */
+header {
+    display: flex;                  
+    justify-content: space-between; 
+    align-items: center;            
+    padding: 15px 40px;             
+    background: #111;               
+    font-weight: bold;              
+}
+
+/* linker Text im Header */
+header .left {
+    font-size: 1.4rem;
+    line-height: 1.2;
+}
+
+/* Navigation links */
+nav a {
+    text-decoration: none;
+    color: white;
+    margin-left: 50px;
+    font-size: 2rem;
+    font-weight: 900;
+}
+
+nav a:hover {
+    color: #2ee7ff;
+}
+
+/* ---------------- HAUPTBEREICH ---------------- */
+.hero {
+    padding: 80px;
+}
+
+/* Hauptüberschrift */
+.hero h1 {
+    font-size: 5rem;
+    font-weight: 900;
+    margin-bottom: 40px;
+}
+
+/* Unterüberschriften (Genre) */
+.hero h2 {
+    font-size: 2rem;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+/* Textabsätze */
+.sub {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 30px;
+    max-width: 900px;
+}
+
+/* Optionales Bild rechts vom Text */
+.genre-img {
+    width: 600px;
+    float: right;
+    margin: 0 0 30px 40px;
+}
+
+/* clearfix für float */
+.hero::after {
+    content: "";
+    display: block;
+    clear: both;
+}

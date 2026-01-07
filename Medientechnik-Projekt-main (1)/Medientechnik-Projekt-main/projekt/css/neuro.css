@@ -1,0 +1,68 @@
+/* Grundsetup für die ganze Seite */
+body {
+    margin: 0;              /* kein Standard-Abstand */
+    padding: 0;             /* kein Innenabstand */
+    background: black;      /* schwarzer Hintergrund */
+    color: white;           /* Text weiß */
+    font-family: Arial, Helvetica, sans-serif; /* einfache Schrift */
+}
+
+/* ---------------- HEADER OBEN ---------------- */
+
+header {
+    display: flex;                  /* Sachen nebeneinander */
+    justify-content: space-between; /* links und rechts trennen */
+    align-items: center;            /* alles schön mittig */
+    padding: 15px 40px;             /* Abstand innen */
+    background: #111;               /* dunkler Balken */
+    font-weight: bold;              /* Text fett */
+}
+
+/* linker Teil im Header (z.B. Logo/Text) */
+header .left {
+    font-size: 1.4rem;  /* etwas größer */
+    line-height: 1.2;   /* Zeilen näher zusammen */
+}
+
+/* Links im Menü */
+nav a {
+    text-decoration: none; /* kein Unterstrich */
+    color: white;          /* weiß */
+    margin-left: 50px;     /* Abstand zwischen Links */
+    font-size: 2rem;       /* groß */
+    font-weight: 900;      /* sehr fett */
+}
+
+/* Farbe ändern beim Drüberfahren */
+nav a:hover {
+    color: #2ee7ff; /* hellblau */
+}
+
+/* ---------------- HERO BEREICH ---------------- */
+
+.hero {
+    padding: 80px;        /* viel Platz außen */
+    overflow: hidden;     /* damit das Bild nix kaputt macht */
+}
+
+/* Bild rechts */
+.brain {
+    width: 650px;              /* Bildgröße */
+    float: right;              /* Bild nach rechts */
+    margin: 0 0 20px 40px;     /* Abstand um das Bild */
+}
+
+/* großer Titel */
+.title h1 {
+    font-size: 5rem;   /* sehr groß */
+    font-weight: 900;  /* sehr fett */
+    margin: 0;         /* kein extra Abstand */
+    line-height: 1.1;  /* enger Zeilenabstand */
+}
+
+/* Text unter dem Titel */
+.sub {
+    margin-top: 40px;  /* Abstand nach oben */
+    font-size: 1.3rem; /* etwas größer */
+    font-weight: 700;  /* fett */
+}

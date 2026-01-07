@@ -1,0 +1,70 @@
+/* Grundsetup für die ganze Seite */
+body {
+    margin: 0;              /* kein Standard-Abstand */
+    padding: 0;             /* kein Innenabstand */
+    background: black;      /* schwarzer Hintergrund */
+    color: white;           /* Text weiß */
+    font-family: Arial, Helvetica, sans-serif; /* einfache Schrift */
+}
+
+/* ---------------- OBERE NAVI ---------------- */
+
+header {
+    display: flex;                  /* Sachen nebeneinander */
+    justify-content: space-between; /* links & rechts verteilen */
+    align-items: center;            /* alles mittig nach oben/unten */
+    padding: 15px 40px;             /* Abstand innen */
+    background: #111;               /* dunkles Grau */
+    font-weight: bold;              /* Text fett */
+}
+
+/* linker Text im Header (z.B. Logo / Name) */
+header .left {
+    font-size: 1.4rem;  /* etwas größer */
+    line-height: 1.2;   /* Zeilen näher zusammen */
+}
+
+/* Links im Menü */
+nav a {
+    text-decoration: none; /* kein Unterstrich */
+    color: white;          /* weißer Text */
+    margin-left: 50px;     /* Abstand zwischen Links */
+    font-size: 2rem;       /* groß */
+    font-weight: 900;      /* sehr fett */
+}
+
+/* wenn man mit Maus drüber geht */
+nav a:hover {
+    color: #2ee7ff; /* hellblau */
+}
+
+/* Hero */
+
+.hero {
+    display: flex;                   /* Text links, Bild rechts */
+    justify-content: space-between;  /* Abstand dazwischen */
+    align-items: flex-start;         /* oben ausrichten */
+    padding: 80px;                   /* viel Platz drumherum */
+}
+
+/* große Überschrift */
+.title h1 {
+    font-size: 5rem;   /* sehr groß */
+    font-weight: 900;  /* sehr fett */
+    margin: 0;         /* kein extra Abstand */
+    line-height: 1.1;  /* enger Zeilenabstand */
+}
+
+/* Text unter dem Titel */
+.sub {
+    margin-top: 50px;  /* Abstand nach oben */
+    font-size: 1.3rem; /* etwas größer als normal */
+    font-weight: 700;  /* fett */
+}
+
+/* ---------------- BILD ---------------- */
+
+.brain {
+    width: 700px;       /* Bildgröße */
+    margin-right: 20px; /* bisschen Abstand rechts */
+}
